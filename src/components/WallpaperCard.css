@@ -1,0 +1,96 @@
+.card {
+  opacity: 0;
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  break-inside: avoid;
+  margin-bottom: 16px;
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.card--visible {
+  animation: fadeInUp var(--transition-slow) forwards;
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: var(--shadow-lg);
+}
+
+.card__image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-card);
+}
+
+.card__skeleton {
+  width: 100%;
+  padding-bottom: 120%;
+  background: linear-gradient(
+    90deg,
+    var(--skeleton) 25%,
+    var(--skeleton-shine) 50%,
+    var(--skeleton) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+}
+
+.card__image {
+  width: 100%;
+  display: block;
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.card__image--loaded {
+  opacity: 1;
+}
+
+.card__image--loaded + .card__skeleton,
+.card__image--loaded ~ .card__skeleton {
+  display: none;
+}
+
+.card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7) 0%,
+    transparent 50%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.card:hover .card__overlay {
+  opacity: 1;
+}
+
+.card__photographer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.card__photographer svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.card__dimensions {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
