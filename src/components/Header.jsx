@@ -42,12 +42,8 @@ export default function Header({ orientation, onOrientationChange }) {
     <header className={`header ${isScrolled ? 'header--scrolled' : ''}`}>
       <div className="header__inner container">
         <a href="/" className="header__logo" onClick={(e) => { e.preventDefault(); navigate('/'); }}>
-          <svg className="header__logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
-            <circle cx="8.5" cy="8.5" r="1.5" />
-            <polyline points="21 15 16 10 5 21" />
-          </svg>
-          <span className="header__logo-text">Wallcraft</span>
+          <img className="header__logo-icon" src="/logo.svg" alt="Wallcraft logo" />
+          <span className="header__logo-text">WallCraft</span>
         </a>
 
         <form className="header__search" onSubmit={handleSearch}>

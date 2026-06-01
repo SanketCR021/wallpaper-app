@@ -37,15 +37,26 @@
 }
 
 .header__logo-icon {
-  width: 28px;
-  height: 28px;
-  color: var(--accent);
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
 }
 
 .header__logo-text {
-  font-size: 1.25rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: background-position 0.4s ease, filter 0.3s ease;
+}
+
+.header__logo:hover .header__logo-text {
+  background-position: 100% center;
+  filter: drop-shadow(0 0 10px var(--accent-glow));
 }
 
 /* Search */

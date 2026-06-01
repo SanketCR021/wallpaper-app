@@ -10,16 +10,84 @@
 
 /* Footer */
 .app__footer {
-  padding: 32px 0;
+  padding: 40px 0 32px;
   border-top: 1px solid var(--border);
-  margin-top: 40px;
-  transition: border-color var(--transition-normal);
+  margin-top: 64px;
+  transition: border-color var(--transition-normal),
+    background-color var(--transition-normal);
 }
 
-.app__footer-text {
-  text-align: center;
+.footer__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Brand */
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer__name {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+}
+
+.footer__tagline {
+  font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+/* Social Links */
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
   font-size: 0.85rem;
+  font-weight: 500;
+  transition: color var(--transition-fast),
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.footer__social-link svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.footer__social-link:hover {
+  color: var(--text-primary);
+  border-color: var(--accent);
+  background-color: var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+/* Credits */
+.footer__credits {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
 }
 
 .app__footer-link {
@@ -31,3 +99,21 @@
 .app__footer-link:hover {
   color: var(--accent-hover);
 }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer__content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer__brand {
+    align-items: center;
+  }
+
+  .footer__credits {
+    align-items: center;
+  }
+}
+

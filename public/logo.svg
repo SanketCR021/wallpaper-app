@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="76 60 360 360">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c6cf0"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6c5ce7"/>
+      <stop offset="100%" style="stop-color:#7c6cf0"/>
+    </linearGradient>
+  </defs>
+  <!-- Overlapping frames -->
+  <rect x="100" y="130" width="200" height="260" rx="24" ry="24" fill="none" stroke="url(#grad)" stroke-width="28" opacity="0.5"/>
+  <rect x="212" y="100" width="200" height="280" rx="24" ry="24" fill="none" stroke="url(#grad)" stroke-width="28"/>
+  <!-- Accent dot -->
+  <circle cx="300" cy="180" r="28" fill="url(#grad2)"/>
+  <!-- Mountain/landscape line -->
+  <polyline points="220,330 280,270 320,300 380,240" fill="none" stroke="url(#grad2)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
